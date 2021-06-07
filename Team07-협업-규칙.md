@@ -2,14 +2,14 @@
 rebase 받는 브랜치는 `main`으로 한다.
 ```
 branch 만들 때  team7 > dev > be/dev
-                               > BE/feature/AAA
-                               > BE/feature/BBB
+                               > be/feature/aaa
+                               > be/feature/bbb
                            > fe/dev 
-                               > FE/feature/AAA
-                               > FE/feature/BBB
+                               > fe/feature/aaa
+                               > fe/feature/bbb
                            > ios/dev 
-                               > FE/feature/AAA
-                               > FE/feature/BBB
+                               > ios/feature/aaa
+                               > ios/feature/bbb
 
 ```
 
