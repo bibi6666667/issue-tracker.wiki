@@ -23,6 +23,12 @@ branch 만들 때  team7 > dev > be/dev
 * test    : 테스트 (테스트 코드 추가, 수정, 삭제: 비즈니스 로직에 변경 없음)
 * chore   : 기타 변경사항 (빌드 스크립트 수정 등)
 
-## Issues
+## Project, Issues
+- Project : BE, FE, iOS 별로 하나씩 만들어 사용 (필요시 추가적으로 만들어서 사용해도 좋아요)
+- Issues : `[BE]`, `[FE]`, `[iOS]` 를 제목 앞에 붙여서 자유롭게 생성
 
-## 
+
+## Milestones, Label
+- Milestones : 이슈들의 목차 느낌으로 만들어 사용
+  - 기획서의 기능 하나 = 마일스톤 하나 로 만들어 볼까요?
+- Label : BE, FE, iOS 별로 하나씩 만들어 사용
