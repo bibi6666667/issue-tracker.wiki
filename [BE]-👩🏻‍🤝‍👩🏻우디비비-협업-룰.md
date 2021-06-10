@@ -35,13 +35,13 @@
 ## 1주차 목표
 
 ### 프로젝트 셋팅
-- [ ] spring.io
-- [ ] ERD 설계
-- [ ] API기능
+- [X] spring.io
+- [X] ERD 설계
+- [X] API 설계
 
 ### API 
 - [ ] 기획서 읽어오고 iOS, FE 분들과 협의하기
-- [ ] MockAPI - Postman으로 만들어 드리기
+- [X] MockAPI
 - [ ] API 완성하기 (1~2주차)
 
 ### 테스트
