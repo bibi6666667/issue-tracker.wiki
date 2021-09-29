@@ -1,1 +1,1 @@
-![스크린샷 2021-09-24 오후 11 15 10](https://user-images.githubusercontent.com/67407678/134689484-b3378c92-6c41-451e-9f3e-29c7f5ae4e97.png)
+<img width="761" alt="Screen Shot 2021-06-08 at 2 12 05 PM" src="https://user-images.githubusercontent.com/74452069/121126668-81cdd580-c863-11eb-9792-38ed15fdfdfa.png">
